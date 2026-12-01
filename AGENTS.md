@@ -5,3 +5,4 @@
 - Use `pnpm exec expo install` for Expo SDK modules. Unistyles 3 uses its Metro integration in `metro.config.cjs` and requires a development build; Expo Go does not include it.
 - App identifiers in `app.config.ts` are examples and must be replaced for a real product.
 - `pnpm check` runs typecheck, lint, formatting, Expo dependency/doctor checks, and web export.
+- Follow `DESIGN.md` for concise UI conventions; choose product-specific components and navigation when implementing real features.
