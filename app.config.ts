@@ -10,10 +10,12 @@ const config: ExpoConfig = {
   icon: './assets/icon.png',
   ios: {
     bundleIdentifier: 'com.example.universalapptemplate',
+    buildNumber: '1',
     supportsTablet: true,
   },
   android: {
     package: 'com.example.universalapptemplate',
+    versionCode: 1,
     adaptiveIcon: {
       backgroundColor: '#F5F5F5',
       foregroundImage: './assets/android-icon-foreground.png',
